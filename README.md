@@ -135,7 +135,7 @@ Here's how many sales cover one month, at the US monthly price with KUMO:
 
 Only count sales you wouldn't have made without Kalodata. Some orders get returned too, so aim a little higher than the table.
 
-To try your own numbers, [download the calculator](kalodata-cost-calculator.xlsx?raw=true). It's an Excel file, and it opens in Google Sheets too. It starts on monthly. Here it is switched to yearly:
+To try your own numbers, [download the calculator](https://raw.githubusercontent.com/derekkumo/kalodata-promo-code-calculator/main/kalodata-cost-calculator.xlsx). It's an Excel file, and it opens in Google Sheets too. It starts on monthly. Here it is switched to yearly:
 
 <p><img src="images/kalodata-cost-calculator.png" width="560" alt="The Kalodata cost calculator set to US Starter, yearly. A $40 product at a 15% commission earns $6.00 per sale, so it takes 8 sales a month to cover it."></p>
 
